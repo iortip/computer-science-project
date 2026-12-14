@@ -1,0 +1,213 @@
+{
+  "results": {
+    "hero canvas есть на десктопе": {
+      "ok": true,
+      "detail": {
+        "canvas": true,
+        "tag": "CANVAS",
+        "w": 1032,
+        "h": 470,
+        "pointer": "none",
+        "hero": {
+          "w": 1032,
+          "h": 470
+        },
+        "webgl2": true,
+        "hidden": false,
+        "visibility": "visible"
+      }
+    },
+    "canvas не перехватывает клики (pointer-events: none)": {
+      "ok": true,
+      "detail": "none"
+    },
+    "canvas по размеру hero": {
+      "ok": true,
+      "detail": {
+        "canvas": [
+          1032,
+          470
+        ],
+        "hero": {
+          "w": 1032,
+          "h": 470
+        }
+      }
+    },
+    "кубы анимируются в кадре": {
+      "ok": true,
+      "detail": {
+        "frames": 96
+      }
+    },
+    "пауза вне вьюпорта (IntersectionObserver)": {
+      "ok": true,
+      "detail": {
+        "frames": 0,
+        "scrollY": 665,
+        "canvasTop": -560
+      }
+    },
+    "split-flap меняет слово": {
+      "ok": true,
+      "detail": {
+        "before": "БЕЗЗУБРЁЖКИ",
+        "after": "БЕЗВОДЫ"
+      }
+    },
+    "split-flap: ширина строки не скачет": {
+      "ok": true,
+      "detail": {
+        "before": 465.09,
+        "after": 465.09
+      }
+    },
+    "split-flap: высота H1 не меняется": {
+      "ok": true,
+      "detail": {
+        "before": 93.81,
+        "after": 93.81
+      }
+    },
+    "CLS главной ~ 0 (порог 0.01)": {
+      "ok": true,
+      "detail": {
+        "cls": 0
+      }
+    },
+    "split-flap: aria-live=off + тихий текст для скринридера": {
+      "ok": true,
+      "detail": {
+        "live": "off",
+        "sr": "без повторов"
+      }
+    },
+    "spring-индикатор переехал": {
+      "ok": true,
+      "detail": {
+        "before": "matrix(1, 0, 0, 1, 4, 0)",
+        "after": "matrix(1, 0, 0, 1, 321, 0)"
+      }
+    },
+    "aria-current следует за активным табом": {
+      "ok": true,
+      "detail": "Статистика"
+    },
+    "reduced-motion: кадр статичен (два скриншота совпали)": {
+      "ok": true,
+      "detail": {
+        "canvas": true
+      }
+    },
+    "reduced-motion: split-flap — одно слово": {
+      "ok": true,
+      "detail": "БЕЗПОВТОРОВ"
+    },
+    "reduced-motion: пятна фона статичны": {
+      "ok": true,
+      "detail": "0s"
+    },
+    "слой фона: fixed, pointer-events none, 3 пятна + сетка + шум": {
+      "ok": true,
+      "detail": {
+        "fixed": "fixed",
+        "pe": "none",
+        "spots": 3,
+        "grid": true,
+        "noise": true
+      }
+    },
+    "без WebGL2: канваса нет, слой фона на месте": {
+      "ok": true,
+      "detail": {
+        "canvas": false,
+        "bg": true,
+        "h1": true
+      }
+    },
+    "без WebGL2: консоль чистая": {
+      "ok": true,
+      "detail": []
+    },
+    "моб. навигация: высота 64 и отступ снизу": {
+      "ok": true,
+      "detail": {
+        "rest": 0,
+        "navH": 64,
+        "navBottom": 10,
+        "navRadius": "22px",
+        "blur": "blur(26px) saturate(1.9)",
+        "bg": "rgba(7, 15, 32, 0.07)",
+        "pad": 88,
+        "need": 74,
+        "footBottom": 756,
+        "navTop": 770,
+        "overflow": 0
+      }
+    },
+    "моб. навигация стеклянная (backdrop-filter)": {
+      "ok": true,
+      "detail": "blur(26px) saturate(1.9)"
+    },
+    "моб. навигация: радиус 22": {
+      "ok": true,
+      "detail": "22px"
+    },
+    "main padding-bottom > навигация + safe-area": {
+      "ok": true,
+      "detail": {
+        "pad": 88,
+        "need": 74
+      }
+    },
+    "контент внизу не перекрыт навигацией": {
+      "ok": true,
+      "detail": {
+        "footBottom": 756,
+        "navTop": 770,
+        "scrollRest": 0
+      }
+    },
+    "моб. 390×844 без overflow": {
+      "ok": true,
+      "detail": 0
+    },
+    "панель ответа не открыта сразу": {
+      "ok": true,
+      "detail": {
+        "open": false,
+        "navAway": false
+      }
+    },
+    "панель ответа появляется при скролле к полю": {
+      "ok": true,
+      "detail": {
+        "open": true,
+        "h": 72,
+        "blur": "blur(26px) saturate(1.9)",
+        "navAway": true,
+        "blurred": 2,
+        "jump": {
+          "y": 499,
+          "max": 582,
+          "rowBottom": 40
+        }
+      }
+    },
+    "панель ответа стеклянная": {
+      "ok": true,
+      "detail": "blur(26px) saturate(1.9)"
+    },
+    "в кадре не более 2 размытых плоскостей": {
+      "ok": true,
+      "detail": {
+        "blurred": 2
+      }
+    },
+    "__errors": [],
+    "__warnings": []
+  },
+  "errors": [],
+  "warnings": [],
+  "failed": []
+}

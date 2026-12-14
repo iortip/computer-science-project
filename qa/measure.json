@@ -1,0 +1,296 @@
+{
+  "results": {
+    "desktop/home": {
+      "viewport": "1424x905",
+      "overflowX": 0,
+      "pageH": 1145,
+      "smallText": [],
+      "truncated": [],
+      "overlaps": [],
+      "smallTargets": [
+        "nav-item is-active 103×38",
+        "nav-item 128×38",
+        "nav-item 80×38",
+        "nav-item 125×38",
+        "cmdk 144×40",
+        "Светлая тема 38×34",
+        "Тёмная тема 38×34",
+        "Системная тема 38×34",
+        "link 92×32",
+        "foot-key 26×20"
+      ],
+      "blurLayers": [
+        "hdr",
+        "nav is-pilled",
+        "card card--sheen card--blur continue-card"
+      ],
+      "h1": 46,
+      "cards": [
+        387,
+        508,
+        508,
+        508
+      ]
+    },
+    "desktop/train": {
+      "viewport": "1424x905",
+      "overflowX": 0,
+      "pageH": 905,
+      "smallText": [],
+      "truncated": [],
+      "overlaps": [],
+      "smallTargets": [
+        "nav-item 103×38",
+        "nav-item is-active 128×38",
+        "nav-item 80×38",
+        "nav-item 125×38",
+        "cmdk 144×40",
+        "Светлая тема 38×34",
+        "Тёмная тема 38×34",
+        "Системная тема 38×34",
+        "link link--quiet 80×32",
+        "tool 111×40",
+        "tool 96×40",
+        "foot-key 26×20"
+      ],
+      "blurLayers": [
+        "hdr",
+        "nav is-pilled",
+        "card card--blur task-card"
+      ],
+      "h1": null,
+      "cards": [
+        820
+      ]
+    },
+    "desktop/train-answered": {
+      "viewport": "1424x905",
+      "overflowX": 0,
+      "pageH": 1049,
+      "smallText": [],
+      "truncated": [],
+      "overlaps": [],
+      "smallTargets": [
+        "nav-item 103×38",
+        "nav-item is-active 128×38",
+        "nav-item 80×38",
+        "nav-item 125×38",
+        "cmdk 144×40",
+        "Светлая тема 38×34",
+        "Тёмная тема 38×34",
+        "Системная тема 38×34",
+        "link link--quiet 80×32",
+        "tool 111×40",
+        "foot-key 26×20"
+      ],
+      "blurLayers": [
+        "hdr",
+        "nav is-pilled",
+        "card card--blur task-card"
+      ],
+      "h1": null,
+      "cards": [
+        820
+      ]
+    },
+    "desktop/result": {
+      "viewport": "1424x905",
+      "overflowX": 0,
+      "pageH": 1466,
+      "smallText": [],
+      "truncated": [],
+      "overlaps": [],
+      "smallTargets": [
+        "nav-item 103×38",
+        "nav-item 128×38",
+        "nav-item is-active 80×38",
+        "nav-item 125×38",
+        "cmdk 144×40",
+        "Светлая тема 38×34",
+        "Тёмная тема 38×34",
+        "Системная тема 38×34",
+        "foot-key 26×20"
+      ],
+      "blurLayers": [
+        "hdr",
+        "nav is-pilled",
+        "card card--blur result-hero"
+      ],
+      "h1": 28,
+      "cards": [
+        860,
+        860
+      ]
+    },
+    "desktop/stats": {
+      "viewport": "1424x905",
+      "overflowX": 0,
+      "pageH": 1929,
+      "smallText": [],
+      "truncated": [],
+      "overlaps": [],
+      "smallTargets": [
+        "nav-item 103×38",
+        "nav-item 128×38",
+        "nav-item 80×38",
+        "nav-item is-active 125×38",
+        "cmdk 144×40",
+        "Светлая тема 38×34",
+        "Тёмная тема 38×34",
+        "Системная тема 38×34",
+        "link 100×32",
+        "btn btn--quiet btn--sm 94×34",
+        "btn btn--quiet btn--sm 94×34",
+        "btn btn--quiet btn--sm 94×34",
+        "btn btn--quiet btn--sm 94×34",
+        "btn btn--quiet btn--sm 94×34",
+        "btn btn--quiet btn--sm 94×34",
+        "btn btn--quiet btn--sm 94×34",
+        "btn btn--quiet btn--sm 94×34",
+        "foot-key 26×20"
+      ],
+      "blurLayers": [
+        "hdr",
+        "nav is-pilled",
+        "card card--blur chart-card"
+      ],
+      "h1": 28,
+      "cards": [
+        249,
+        249,
+        249,
+        249
+      ]
+    },
+    "mobile/stats": {
+      "viewport": "390x844",
+      "overflowX": 0,
+      "pageH": 2205,
+      "smallText": [],
+      "truncated": [],
+      "overlaps": [],
+      "smallTargets": [],
+      "blurLayers": [
+        "hdr",
+        "card card--blur chart-card",
+        "bottom-nav"
+      ],
+      "h1": 21,
+      "cards": [
+        175,
+        175,
+        175,
+        175
+      ]
+    },
+    "mobile/home": {
+      "viewport": "390x844",
+      "overflowX": 0,
+      "pageH": 1788,
+      "smallText": [],
+      "truncated": [],
+      "overlaps": [],
+      "smallTargets": [],
+      "blurLayers": [
+        "hdr",
+        "card card--sheen card--blur continue-card",
+        "bottom-nav"
+      ],
+      "h1": 32,
+      "cards": [
+        358,
+        358,
+        358,
+        358
+      ]
+    },
+    "mobile/home-geometry": {
+      "hdr": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 57
+      },
+      "title": {
+        "x": 16,
+        "y": 185,
+        "w": 326,
+        "h": 66
+      },
+      "cta": {
+        "x": 16,
+        "y": 340,
+        "w": 174,
+        "h": 52
+      },
+      "aside": {
+        "x": 16,
+        "y": 484,
+        "w": 358,
+        "h": 309
+      },
+      "nav": {
+        "x": 12,
+        "y": 770,
+        "w": 366,
+        "h": 64
+      },
+      "grid": {
+        "x": 16,
+        "y": 887,
+        "w": 358,
+        "h": 562
+      },
+      "card": {
+        "x": 16,
+        "y": 887,
+        "w": 358,
+        "h": 133
+      },
+      "foot": {
+        "x": 0,
+        "y": 1637,
+        "w": 390,
+        "h": 151
+      }
+    },
+    "mobile/train": {
+      "viewport": "390x844",
+      "overflowX": 0,
+      "pageH": 946,
+      "smallText": [],
+      "truncated": [],
+      "overlaps": [],
+      "smallTargets": [],
+      "blurLayers": [
+        "hdr",
+        "card card--blur task-card",
+        "bottom-nav"
+      ],
+      "h1": null,
+      "cards": [
+        358
+      ]
+    },
+    "mobile/test": {
+      "viewport": "390x844",
+      "overflowX": 0,
+      "pageH": 844,
+      "smallText": [],
+      "truncated": [],
+      "overlaps": [],
+      "smallTargets": [],
+      "blurLayers": [
+        "hdr",
+        "card card--blur task-card",
+        "bottom-nav"
+      ],
+      "h1": null,
+      "cards": [
+        358
+      ]
+    }
+  },
+  "consoleErrors": [],
+  "problems": []
+}

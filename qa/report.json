@@ -1,0 +1,25 @@
+{
+  "steps": [
+    "title: 101 · тренажёр ОГЭ по информатике",
+    "h1: ОГЭ по информатикеБЕЗПОВТОРОВбез повторов",
+    "theme after click: dark",
+    "empty submit error visible: true",
+    "feedback: Мимо",
+    "answer shown: 9A",
+    "solution text len: 124",
+    "result title: 0 из 10",
+    "stats metrics: 11 | 0 | 0% | 1",
+    "palette open: true",
+    "mobile overflow home: 0",
+    "mobile overflow train: 0",
+    "small targets (mobile): нет",
+    "mobile overflow stats: 0",
+    "mobile theme: dark",
+    "view transitions: function",
+    "reduced-motion css: true",
+    "fonts: true",
+    "localStorage keys: oge101_v2"
+  ],
+  "errors": [],
+  "warnings": []
+}

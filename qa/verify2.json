@@ -1,0 +1,132 @@
+{
+ "light": {
+  "name": "light",
+  "theme": "light",
+  "bodyBg": "rgb(243, 246, 252)",
+  "rows": [
+   {
+    "sel": "h1",
+    "size": 46,
+    "ratio": 17.54,
+    "need": 3,
+    "ok": true
+   },
+   {
+    "sel": ".chip",
+    "size": 13,
+    "ratio": 6.56,
+    "need": 4.5,
+    "ok": true
+   },
+   {
+    "sel": ".hero-sub",
+    "size": 17,
+    "ratio": 6.33,
+    "need": 4.5,
+    "ok": true
+   },
+   {
+    "sel": ".card p",
+    "size": 21,
+    "ratio": 18.98,
+    "need": 3,
+    "ok": true
+   },
+   {
+    "sel": ".btn--primary",
+    "size": 17,
+    "ratio": 5.07,
+    "need": 4.5,
+    "ok": true
+   },
+   {
+    "sel": ".topic-blurb",
+    "size": 13,
+    "ratio": 6.86,
+    "need": 4.5,
+    "ok": true
+   },
+   {
+    "sel": ".foot",
+    "size": 13,
+    "ratio": 5.19,
+    "need": 4.5,
+    "ok": true
+   },
+   {
+    "sel": ".nav-item",
+    "size": 13,
+    "ratio": 5.07,
+    "need": 4.5,
+    "ok": true
+   }
+  ],
+  "fails": []
+ },
+ "dark": {
+  "name": "dark",
+  "theme": "dark",
+  "bodyBg": "rgb(5, 7, 15)",
+  "rows": [
+   {
+    "sel": "h1",
+    "size": 46,
+    "ratio": 17.75,
+    "need": 3,
+    "ok": true
+   },
+   {
+    "sel": ".chip",
+    "size": 13,
+    "ratio": 7.93,
+    "need": 4.5,
+    "ok": true
+   },
+   {
+    "sel": ".hero-sub",
+    "size": 17,
+    "ratio": 9.14,
+    "need": 4.5,
+    "ok": true
+   },
+   {
+    "sel": ".card p",
+    "size": 21,
+    "ratio": 16.13,
+    "need": 3,
+    "ok": true
+   },
+   {
+    "sel": ".btn--primary",
+    "size": 17,
+    "ratio": 5,
+    "need": 4.5,
+    "ok": true
+   },
+   {
+    "sel": ".topic-blurb",
+    "size": 13,
+    "ratio": 8.3,
+    "need": 4.5,
+    "ok": true
+   },
+   {
+    "sel": ".foot",
+    "size": 13,
+    "ratio": 7.33,
+    "need": 4.5,
+    "ok": true
+   },
+   {
+    "sel": ".nav-item",
+    "size": 13,
+    "ratio": 5,
+    "need": 4.5,
+    "ok": true
+   }
+  ],
+  "fails": []
+ },
+ "errors": []
+}
+провалы: {"light":[],"dark":[]} консоль: []

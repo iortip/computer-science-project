@@ -1,0 +1,75 @@
+{
+  "generatedAt": "2026-11-17T19:53:34.359Z",
+  "low": false,
+  "viewport": "1440x900",
+  "screens": {
+    "desktop/home-light": {
+      "viewport": "1424x805",
+      "theme": "light",
+      "fx": "high",
+      "rows": [
+        {
+          "cls": "chip",
+          "bg": "rgba(255, 255, 255, 0.5)",
+          "alpha": 0.5,
+          "blur": "none",
+          "border": "rgba(11, 26, 54, 0.1)",
+          "shadow": "none"
+        },
+        {
+          "cls": "card card--sheen card--blur continue-card",
+          "bg": "rgba(255, 255, 255, 0.5)",
+          "alpha": 0.5,
+          "blur": "blur(36px) saturate(1.7)",
+          "border": "rgba(0, 0, 0, 0)",
+          "shadow": "rgba(255, 255, 255, 0.95) 0px 1px 0px 0px inset, rgba(11, 26, 54"
+        },
+        {
+          "cls": "chip chip--warm",
+          "bg": "rgba(201, 134, 0, 0.11)",
+          "alpha": 0.11,
+          "blur": "none",
+          "border": "rgba(201, 134, 0, 0.11)",
+          "shadow": "none"
+        },
+        {
+          "cls": "card card--sheen card--interactive topic-card",
+          "bg": "rgba(255, 255, 255, 0.5)",
+          "alpha": 0.5,
+          "blur": "none",
+          "border": "rgba(11, 26, 54, 0.1)",
+          "shadow": "rgba(255, 255, 255, 0.95) 0px 1px 0px 0px inset, rgba(11, 26, 54"
+        }
+      ],
+      "blurCount": 3,
+      "blurLayers": [
+        "hdr",
+        "nav is-pilled",
+        "card card--sheen card--blur continue-card"
+      ],
+      "bgLayer": {
+        "position": "fixed",
+        "zIndex": "0",
+        "pointerEvents": "none",
+        "ariaHidden": "true",
+        "spots": 3,
+        "spotBlur": "blur(90px)",
+        "spotAnim": "46s",
+        "grid": true,
+        "noise": true
+      },
+      "sheen": {
+        "has": true,
+        "sx": ""
+      },
+      "specular": {
+        "a": 20,
+        "b": 79.9,
+        "moved": true,
+        "lit": true,
+        "afterLeave": "0"
+      }
+    }
+  },
+  "console": []
+}

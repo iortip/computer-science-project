@@ -1,0 +1,903 @@
+{
+  "consoleErrors": [],
+  "byScreen": {
+    "light/home": {
+      "fails": [
+        {
+          "el": "button.brand>span.brand-text>span.brand-sub",
+          "text": "ОГЭ · информатика",
+          "fs": 13,
+          "bold": false,
+          "ratio": 4.27,
+          "need": 4.5,
+          "color": "rgb(107, 104, 136)",
+          "bg": "rgb(230,230,235)"
+        },
+        {
+          "el": "div.hdr-actions>button.cmdk>kbd.kbd",
+          "text": "Ctrl K",
+          "fs": 13,
+          "bold": false,
+          "ratio": 4.02,
+          "need": 4.5,
+          "color": "rgb(115, 112, 144)",
+          "bg": "rgb(237,236,243)"
+        },
+        {
+          "el": "div.reveal.hero-metrics>span.hero-metric>span.hero-metric-k",
+          "text": "Точность",
+          "fs": 13,
+          "bold": false,
+          "ratio": 3.93,
+          "need": 4.5,
+          "color": "rgb(107, 104, 136)",
+          "bg": "rgb(221,221,229)"
+        }
+      ],
+      "trunc": [],
+      "samples": [
+        {
+          "sel": ".hero-title",
+          "fs": 66,
+          "ratio": 9.22
+        },
+        {
+          "sel": ".hero-sub",
+          "fs": 17,
+          "ratio": 6.41
+        },
+        {
+          "sel": ".hero-metric-k",
+          "fs": 13,
+          "ratio": 3.93
+        },
+        {
+          "sel": ".hero-metric-v",
+          "fs": 17,
+          "ratio": 9.22
+        },
+        {
+          "sel": ".chip",
+          "fs": 13,
+          "ratio": 6.51
+        },
+        {
+          "sel": ".topic-name",
+          "fs": 15,
+          "ratio": 11.01
+        },
+        {
+          "sel": ".topic-blurb",
+          "fs": 13,
+          "ratio": 7.65
+        },
+        {
+          "sel": ".topic-count",
+          "fs": 13,
+          "ratio": 4.69
+        },
+        {
+          "sel": ".eyebrow",
+          "fs": 13,
+          "ratio": 4.69
+        },
+        {
+          "sel": ".foot-inner span",
+          "fs": 13,
+          "ratio": 3.93
+        },
+        {
+          "sel": ".nav-item",
+          "fs": 13,
+          "ratio": 11.59
+        },
+        {
+          "sel": ".segmented-item",
+          "fs": 13,
+          "ratio": 16.01
+        },
+        {
+          "sel": ".kbd",
+          "fs": 13,
+          "ratio": 4.02
+        },
+        {
+          "sel": ".continue-sub",
+          "fs": 13,
+          "ratio": 7.65
+        },
+        {
+          "sel": ".continue-topic",
+          "fs": 21,
+          "ratio": 11.01
+        },
+        {
+          "sel": ".ring-label",
+          "fs": 13,
+          "ratio": 4.69
+        },
+        {
+          "sel": ".link",
+          "fs": 13,
+          "ratio": 4.6
+        },
+        {
+          "sel": ".btn--primary .btn-text",
+          "fs": 17,
+          "ratio": 11.59
+        }
+      ],
+      "debug": [
+        {
+          "sel": ".topic-blurb",
+          "pageBg": [
+            243,
+            246,
+            252
+          ],
+          "finalBg": [
+            241,
+            241,
+            243
+          ],
+          "ratio": 7.65
+        },
+        {
+          "sel": ".foot-inner span",
+          "pageBg": [
+            243,
+            246,
+            252
+          ],
+          "finalBg": [
+            221,
+            221,
+            229
+          ],
+          "ratio": 3.93
+        },
+        {
+          "sel": ".hero-sub",
+          "pageBg": [
+            243,
+            246,
+            252
+          ],
+          "finalBg": [
+            221,
+            221,
+            229
+          ],
+          "ratio": 6.41
+        }
+      ],
+      "overlaps": [],
+      "theme": "light"
+    },
+    "light/train": {
+      "fails": [],
+      "trunc": [],
+      "samples": [
+        {
+          "sel": ".chip",
+          "fs": 13,
+          "ratio": 8.49
+        },
+        {
+          "sel": ".eyebrow",
+          "fs": 13,
+          "ratio": 5.16
+        },
+        {
+          "sel": ".foot-inner span",
+          "fs": 13,
+          "ratio": 4.85
+        },
+        {
+          "sel": ".nav-item",
+          "fs": 13,
+          "ratio": 8.43
+        },
+        {
+          "sel": ".segmented-item",
+          "fs": 13,
+          "ratio": 16.59
+        },
+        {
+          "sel": ".kbd",
+          "fs": 13,
+          "ratio": 4.93
+        },
+        {
+          "sel": ".task-text",
+          "fs": 17,
+          "ratio": 16.37
+        },
+        {
+          "sel": ".score-all",
+          "fs": 13,
+          "ratio": 8.49
+        },
+        {
+          "sel": ".bar-sub",
+          "fs": 13,
+          "ratio": 7.92
+        },
+        {
+          "sel": ".link",
+          "fs": 13,
+          "ratio": 8.43
+        },
+        {
+          "sel": ".btn--primary .btn-text",
+          "fs": 15,
+          "ratio": 11.59
+        }
+      ],
+      "debug": [
+        {
+          "sel": ".foot-inner span",
+          "pageBg": [
+            243,
+            246,
+            252
+          ],
+          "finalBg": [
+            245,
+            244,
+            251
+          ],
+          "ratio": 4.85
+        }
+      ],
+      "overlaps": [],
+      "theme": "light"
+    },
+    "light/train-answered": {
+      "fails": [],
+      "trunc": [],
+      "samples": [
+        {
+          "sel": ".chip",
+          "fs": 13,
+          "ratio": 8.49
+        },
+        {
+          "sel": ".eyebrow",
+          "fs": 13,
+          "ratio": 5.16
+        },
+        {
+          "sel": ".foot-inner span",
+          "fs": 13,
+          "ratio": 4.85
+        },
+        {
+          "sel": ".nav-item",
+          "fs": 13,
+          "ratio": 8.43
+        },
+        {
+          "sel": ".segmented-item",
+          "fs": 13,
+          "ratio": 16.59
+        },
+        {
+          "sel": ".kbd",
+          "fs": 13,
+          "ratio": 4.93
+        },
+        {
+          "sel": ".task-text",
+          "fs": 17,
+          "ratio": 16.37
+        },
+        {
+          "sel": ".acc-meta",
+          "fs": 13,
+          "ratio": 5.3
+        },
+        {
+          "sel": ".score-all",
+          "fs": 13,
+          "ratio": 8.49
+        },
+        {
+          "sel": ".bar-sub",
+          "fs": 13,
+          "ratio": 7.92
+        },
+        {
+          "sel": ".link",
+          "fs": 13,
+          "ratio": 8.43
+        },
+        {
+          "sel": ".btn--primary .btn-text",
+          "fs": 15,
+          "ratio": 11.59
+        }
+      ],
+      "debug": [
+        {
+          "sel": ".foot-inner span",
+          "pageBg": [
+            243,
+            246,
+            252
+          ],
+          "finalBg": [
+            245,
+            244,
+            251
+          ],
+          "ratio": 4.85
+        }
+      ],
+      "overlaps": [],
+      "theme": "light"
+    },
+    "light/result": {
+      "fails": [],
+      "trunc": [],
+      "samples": [
+        {
+          "sel": ".eyebrow",
+          "fs": 13,
+          "ratio": 5.16
+        },
+        {
+          "sel": ".brow-name",
+          "fs": 14,
+          "ratio": 16.28
+        },
+        {
+          "sel": ".brow-num",
+          "fs": 13,
+          "ratio": 8.38
+        },
+        {
+          "sel": ".foot-inner span",
+          "fs": 13,
+          "ratio": 4.85
+        },
+        {
+          "sel": ".nav-item",
+          "fs": 13,
+          "ratio": 8.43
+        },
+        {
+          "sel": ".segmented-item",
+          "fs": 13,
+          "ratio": 16.59
+        },
+        {
+          "sel": ".kbd",
+          "fs": 13,
+          "ratio": 4.93
+        },
+        {
+          "sel": ".task-text",
+          "fs": 15,
+          "ratio": 16.51
+        },
+        {
+          "sel": ".acc-meta",
+          "fs": 13,
+          "ratio": 5.2
+        },
+        {
+          "sel": ".ring-label",
+          "fs": 13,
+          "ratio": 5.16
+        },
+        {
+          "sel": ".btn--primary .btn-text",
+          "fs": 15,
+          "ratio": 11.59
+        },
+        {
+          "sel": ".btn--ghost .btn-text",
+          "fs": 15,
+          "ratio": 16.82
+        }
+      ],
+      "debug": [
+        {
+          "sel": ".foot-inner span",
+          "pageBg": [
+            243,
+            246,
+            252
+          ],
+          "finalBg": [
+            245,
+            244,
+            251
+          ],
+          "ratio": 4.85
+        }
+      ],
+      "overlaps": [],
+      "theme": "light"
+    },
+    "light/stats": {
+      "fails": [],
+      "trunc": [],
+      "samples": [
+        {
+          "sel": ".metric-k",
+          "fs": 13,
+          "ratio": 5.2
+        },
+        {
+          "sel": ".metric-note",
+          "fs": 13,
+          "ratio": 5.2
+        },
+        {
+          "sel": ".metric-v",
+          "fs": 32,
+          "ratio": 16.51
+        },
+        {
+          "sel": ".brow-name",
+          "fs": 14,
+          "ratio": 16.28
+        },
+        {
+          "sel": ".brow-num",
+          "fs": 13,
+          "ratio": 8.38
+        },
+        {
+          "sel": ".foot-inner span",
+          "fs": 13,
+          "ratio": 4.85
+        },
+        {
+          "sel": ".nav-item",
+          "fs": 13,
+          "ratio": 8.43
+        },
+        {
+          "sel": ".segmented-item",
+          "fs": 13,
+          "ratio": 16.59
+        },
+        {
+          "sel": ".kbd",
+          "fs": 13,
+          "ratio": 4.93
+        },
+        {
+          "sel": ".chart-label",
+          "fs": 13,
+          "ratio": 5.16
+        },
+        {
+          "sel": ".weak-name",
+          "fs": 14,
+          "ratio": 16.28
+        },
+        {
+          "sel": ".weak-meta",
+          "fs": 13,
+          "ratio": 5.13
+        },
+        {
+          "sel": ".link",
+          "fs": 13,
+          "ratio": 5.69
+        },
+        {
+          "sel": ".btn--ghost .btn-text",
+          "fs": 15,
+          "ratio": 16.82
+        }
+      ],
+      "debug": [
+        {
+          "sel": ".metric-k",
+          "pageBg": [
+            242,
+            245,
+            251
+          ],
+          "finalBg": [
+            254,
+            253,
+            252
+          ],
+          "ratio": 5.2
+        },
+        {
+          "sel": ".foot-inner span",
+          "pageBg": [
+            243,
+            246,
+            252
+          ],
+          "finalBg": [
+            245,
+            244,
+            251
+          ],
+          "ratio": 4.85
+        }
+      ],
+      "overlaps": [],
+      "theme": "light"
+    },
+    "dark/stats": {
+      "fails": [],
+      "trunc": [],
+      "samples": [
+        {
+          "sel": ".metric-k",
+          "fs": 13,
+          "ratio": 5.88
+        },
+        {
+          "sel": ".metric-note",
+          "fs": 13,
+          "ratio": 5.88
+        },
+        {
+          "sel": ".metric-v",
+          "fs": 32,
+          "ratio": 10.31
+        },
+        {
+          "sel": ".brow-name",
+          "fs": 14,
+          "ratio": 12.51
+        },
+        {
+          "sel": ".brow-num",
+          "fs": 13,
+          "ratio": 9.42
+        },
+        {
+          "sel": ".foot-inner span",
+          "fs": 13,
+          "ratio": 8.59
+        },
+        {
+          "sel": ".nav-item",
+          "fs": 13,
+          "ratio": 9.67
+        },
+        {
+          "sel": ".segmented-item",
+          "fs": 13,
+          "ratio": 5.93
+        },
+        {
+          "sel": ".kbd",
+          "fs": 13,
+          "ratio": 4.81
+        },
+        {
+          "sel": ".chart-label",
+          "fs": 13,
+          "ratio": 6.98
+        },
+        {
+          "sel": ".weak-name",
+          "fs": 14,
+          "ratio": 12.62
+        },
+        {
+          "sel": ".weak-meta",
+          "fs": 13,
+          "ratio": 7.14
+        },
+        {
+          "sel": ".link",
+          "fs": 13,
+          "ratio": 10.16
+        },
+        {
+          "sel": ".btn--ghost .btn-text",
+          "fs": 15,
+          "ratio": 13.62
+        }
+      ],
+      "debug": [
+        {
+          "sel": ".metric-k",
+          "pageBg": [
+            9,
+            20,
+            44
+          ],
+          "finalBg": [
+            53,
+            56,
+            74
+          ],
+          "ratio": 5.88
+        },
+        {
+          "sel": ".foot-inner span",
+          "pageBg": [
+            7,
+            18,
+            40
+          ],
+          "finalBg": [
+            24,
+            27,
+            47
+          ],
+          "ratio": 8.59
+        }
+      ],
+      "overlaps": [],
+      "theme": "dark"
+    },
+    "dark/home": {
+      "fails": [],
+      "trunc": [],
+      "samples": [
+        {
+          "sel": ".hero-title",
+          "fs": 66,
+          "ratio": 15.35
+        },
+        {
+          "sel": ".hero-sub",
+          "fs": 17,
+          "ratio": 11.45
+        },
+        {
+          "sel": ".hero-metric-k",
+          "fs": 13,
+          "ratio": 8.68
+        },
+        {
+          "sel": ".hero-metric-v",
+          "fs": 17,
+          "ratio": 15.35
+        },
+        {
+          "sel": ".chip",
+          "fs": 13,
+          "ratio": 7.94
+        },
+        {
+          "sel": ".topic-name",
+          "fs": 15,
+          "ratio": 12.6
+        },
+        {
+          "sel": ".topic-blurb",
+          "fs": 13,
+          "ratio": 9.4
+        },
+        {
+          "sel": ".topic-count",
+          "fs": 13,
+          "ratio": 7.12
+        },
+        {
+          "sel": ".eyebrow",
+          "fs": 13,
+          "ratio": 7.12
+        },
+        {
+          "sel": ".foot-inner span",
+          "fs": 13,
+          "ratio": 8.68
+        },
+        {
+          "sel": ".nav-item",
+          "fs": 13,
+          "ratio": 10.89
+        },
+        {
+          "sel": ".segmented-item",
+          "fs": 13,
+          "ratio": 6.07
+        },
+        {
+          "sel": ".kbd",
+          "fs": 13,
+          "ratio": 4.88
+        },
+        {
+          "sel": ".continue-sub",
+          "fs": 13,
+          "ratio": 9.4
+        },
+        {
+          "sel": ".continue-topic",
+          "fs": 21,
+          "ratio": 12.6
+        },
+        {
+          "sel": ".ring-label",
+          "fs": 13,
+          "ratio": 7.12
+        },
+        {
+          "sel": ".link",
+          "fs": 13,
+          "ratio": 10.27
+        },
+        {
+          "sel": ".btn--primary .btn-text",
+          "fs": 17,
+          "ratio": 10.89
+        }
+      ],
+      "debug": [
+        {
+          "sel": ".topic-blurb",
+          "pageBg": [
+            7,
+            18,
+            40
+          ],
+          "finalBg": [
+            40,
+            42,
+            61
+          ],
+          "ratio": 9.4
+        },
+        {
+          "sel": ".foot-inner span",
+          "pageBg": [
+            7,
+            18,
+            40
+          ],
+          "finalBg": [
+            23,
+            26,
+            46
+          ],
+          "ratio": 8.68
+        },
+        {
+          "sel": ".hero-sub",
+          "pageBg": [
+            9,
+            20,
+            43
+          ],
+          "finalBg": [
+            23,
+            26,
+            46
+          ],
+          "ratio": 11.45
+        }
+      ],
+      "overlaps": [],
+      "theme": "dark"
+    },
+    "dark/train": {
+      "fails": [],
+      "trunc": [],
+      "samples": [
+        {
+          "sel": ".chip",
+          "fs": 13,
+          "ratio": 7.94
+        },
+        {
+          "sel": ".eyebrow",
+          "fs": 13,
+          "ratio": 7.12
+        },
+        {
+          "sel": ".foot-inner span",
+          "fs": 13,
+          "ratio": 8.68
+        },
+        {
+          "sel": ".nav-item",
+          "fs": 13,
+          "ratio": 9.78
+        },
+        {
+          "sel": ".segmented-item",
+          "fs": 13,
+          "ratio": 6.07
+        },
+        {
+          "sel": ".kbd",
+          "fs": 13,
+          "ratio": 4.88
+        },
+        {
+          "sel": ".task-text",
+          "fs": 17,
+          "ratio": 12.6
+        },
+        {
+          "sel": ".acc-meta",
+          "fs": 13,
+          "ratio": 6.24
+        },
+        {
+          "sel": ".score-all",
+          "fs": 13,
+          "ratio": 7.94
+        },
+        {
+          "sel": ".bar-sub",
+          "fs": 13,
+          "ratio": 11.45
+        },
+        {
+          "sel": ".link",
+          "fs": 13,
+          "ratio": 9.4
+        },
+        {
+          "sel": ".btn--primary .btn-text",
+          "fs": 15,
+          "ratio": 10.89
+        }
+      ],
+      "debug": [
+        {
+          "sel": ".foot-inner span",
+          "pageBg": [
+            7,
+            18,
+            40
+          ],
+          "finalBg": [
+            23,
+            26,
+            46
+          ],
+          "ratio": 8.68
+        }
+      ],
+      "overlaps": [],
+      "theme": "dark"
+    }
+  },
+  "totalFails": 3,
+  "uniq": {
+    "button.brand>span.brand-text>span.brand-sub|13": {
+      "screen": "light/home",
+      "el": "button.brand>span.brand-text>span.brand-sub",
+      "text": "ОГЭ · информатика",
+      "fs": 13,
+      "bold": false,
+      "ratio": 4.27,
+      "need": 4.5,
+      "color": "rgb(107, 104, 136)",
+      "bg": "rgb(230,230,235)"
+    },
+    "div.hdr-actions>button.cmdk>kbd.kbd|13": {
+      "screen": "light/home",
+      "el": "div.hdr-actions>button.cmdk>kbd.kbd",
+      "text": "Ctrl K",
+      "fs": 13,
+      "bold": false,
+      "ratio": 4.02,
+      "need": 4.5,
+      "color": "rgb(115, 112, 144)",
+      "bg": "rgb(237,236,243)"
+    },
+    "div.reveal.hero-metrics>span.hero-metric>span.hero-metric-k|13": {
+      "screen": "light/home",
+      "el": "div.reveal.hero-metrics>span.hero-metric>span.hero-metric-k",
+      "text": "Точность",
+      "fs": 13,
+      "bold": false,
+      "ratio": 3.93,
+      "need": 4.5,
+      "color": "rgb(107, 104, 136)",
+      "bg": "rgb(221,221,229)"
+    }
+  }
+}

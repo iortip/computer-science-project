@@ -1,0 +1,141 @@
+{
+  "results": {
+    "fallback: хедер без blur": {
+      "ok": true,
+      "detail": "none"
+    },
+    "fallback: хедер непрозрачный": {
+      "ok": true,
+      "detail": "rgb(10, 21, 38)"
+    },
+    "fallback: текст в хедере читается": {
+      "ok": true,
+      "detail": 16.13
+    },
+    "fallback: подпись бренда читается": {
+      "ok": true,
+      "detail": 7.99
+    },
+    "fallback: футер читается": {
+      "ok": true,
+      "detail": 9.18
+    },
+    "fallback: карточка без blur и непрозрачная": {
+      "ok": true,
+      "detail": "rgb(10, 21, 38)"
+    },
+    "fallback: текст карточки читается": {
+      "ok": true,
+      "detail": 10.06
+    },
+    "fallback: карточка темы непрозрачная": {
+      "ok": true,
+      "detail": "rgb(10, 21, 38)"
+    },
+    "fallback: текст карточки темы читается": {
+      "ok": true,
+      "detail": 10.06
+    },
+    "fallback: кромка ::after снята": {
+      "ok": true,
+      "detail": false
+    },
+    "fallback: нижняя навигация без blur": {
+      "ok": true,
+      "detail": "none"
+    },
+    "fallback: нижняя навигация непрозрачная": {
+      "ok": true,
+      "detail": "rgb(10, 21, 38)"
+    },
+    "fallback: подпись таба читается": {
+      "ok": true,
+      "detail": 18.29
+    },
+    "fallback: шторка открывается": {
+      "ok": true,
+      "detail": "Прервать тест?"
+    },
+    "fallback: шторка без blur": {
+      "ok": true,
+      "detail": "none"
+    },
+    "fallback: шторка непрозрачная": {
+      "ok": true,
+      "detail": {
+        "bg": "rgb(10, 21, 38)",
+        "gradient": false
+      }
+    },
+    "__errors": []
+  },
+  "errors": [],
+  "failed": [],
+  "desk": {
+    "theme": "dark",
+    "hdr": {
+      "sel": ".hdr",
+      "blur": "none",
+      "alpha": 1,
+      "bg": "rgb(10, 21, 38)",
+      "ratio": 16.13,
+      "gradient": false
+    },
+    "hdrSub": {
+      "sel": ".hdr",
+      "blur": "none",
+      "alpha": 1,
+      "bg": "rgb(10, 21, 38)",
+      "ratio": 7.99,
+      "gradient": false
+    },
+    "foot": {
+      "sel": ".foot",
+      "blur": "none",
+      "alpha": 0,
+      "bg": "rgba(0, 0, 0, 0)",
+      "ratio": 9.18,
+      "gradient": false
+    },
+    "nav": {
+      "sel": ".nav-item",
+      "blur": "none",
+      "alpha": 0,
+      "bg": "rgba(0, 0, 0, 0)",
+      "ratio": 21,
+      "gradient": false
+    },
+    "toast": null,
+    "card": {
+      "sel": ".continue-card",
+      "blur": "none",
+      "alpha": 1,
+      "bg": "rgb(10, 21, 38)",
+      "ratio": 10.06,
+      "gradient": false
+    },
+    "topic": {
+      "sel": ".topic-card",
+      "blur": "none",
+      "alpha": 1,
+      "bg": "rgb(10, 21, 38)",
+      "ratio": 10.06,
+      "gradient": false
+    },
+    "metric": null,
+    "field": null
+  },
+  "mob": {
+    "blur": "none",
+    "alpha": 1,
+    "bg": "rgb(10, 21, 38)",
+    "ratio": 18.29
+  },
+  "sheet": {
+    "blur": "none",
+    "alpha": 1,
+    "bg": "rgb(10, 21, 38)",
+    "gradient": false,
+    "title": "Прервать тест?"
+  }
+}
